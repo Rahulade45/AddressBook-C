@@ -1,0 +1,5 @@
+*.o
+address_book
+a.out
+data/contacts.csv
+*:Zone.Identifier
